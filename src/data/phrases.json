@@ -1,0 +1,122 @@
+[
+  {
+    "id": "break-the-ice",
+    "english": "break the ice",
+    "japanese": "緊張をほぐす、場を和ませる",
+    "tags": ["日常会話", "イディオム", "初対面"],
+    "nuance": "初対面同士のぎこちない雰囲気を、軽い話題や冗談で和ませるときに使う定番表現。パーティーや会議の冒頭でよく使われ、\"icebreaker\"（アイスブレイク用の質問やゲーム）という名詞形も頻出。",
+    "nativeExamples": [
+      "Let's play a quick game to break the ice before we start the meeting.",
+      "He told a joke to break the ice at the party."
+    ],
+    "tiktokUrl": "https://www.tiktok.com/@englishwithlucy/video/7011234567890123"
+  },
+  {
+    "id": "hit-the-sack",
+    "english": "hit the sack",
+    "japanese": "寝る、就寝する",
+    "tags": ["日常会話", "スラング", "睡眠"],
+    "nuance": "カジュアルな \"go to bed\" の言い換え。友達同士や家族との会話で使われ、フォーマルな場面には不向き。似た表現に \"hit the hay\" もある。",
+    "nativeExamples": [
+      "I'm exhausted, I'm going to hit the sack early tonight.",
+      "It's already midnight — time to hit the sack."
+    ],
+    "tiktokUrl": "https://www.tiktok.com/@speakenglishwithvanessa/video/7011234567890124"
+  },
+  {
+    "id": "piece-of-cake",
+    "english": "piece of cake",
+    "japanese": "朝飯前、とても簡単なこと",
+    "tags": ["日常会話", "イディオム", "難易度"],
+    "nuance": "何かがとても簡単だったと強調するときの表現。\"easy\" よりも会話にリズムと感情がこもるため、カジュアルな会話でよく好まれる。",
+    "nativeExamples": [
+      "Don't worry about the test, it's a piece of cake.",
+      "She finished the assignment in ten minutes — it was a piece of cake for her."
+    ],
+    "tiktokUrl": "https://www.tiktok.com/@learnenglishwithemma/video/7011234567890125"
+  },
+  {
+    "id": "under-the-weather",
+    "english": "under the weather",
+    "japanese": "体調が悪い、気分がすぐれない",
+    "tags": ["日常会話", "健康", "イディオム"],
+    "nuance": "はっきりとした病名を言うほどではないが、少し体調が悪いことを遠回しに伝える表現。仕事を休む理由を伝えるときなどに便利。",
+    "nativeExamples": [
+      "I'm feeling a bit under the weather today, so I might leave early.",
+      "She's been under the weather since Monday but says it's nothing serious."
+    ],
+    "tiktokUrl": "https://www.tiktok.com/@englishwithlucy/video/7011234567890126"
+  },
+  {
+    "id": "play-it-by-ear",
+    "english": "play it by ear",
+    "japanese": "その場の状況に応じて決める、臨機応変にやる",
+    "tags": ["ビジネス", "イディオム", "計画"],
+    "nuance": "事前に細かく計画せず、状況を見ながら対応する姿勢を表す。予定が未定なときや、柔軟に対応したい場面で自然に使える。",
+    "nativeExamples": [
+      "We don't have a fixed schedule, let's just play it by ear.",
+      "I'm not sure what time we'll arrive — we'll play it by ear."
+    ],
+    "tiktokUrl": "https://www.tiktok.com/@speakenglishwithvanessa/video/7011234567890127"
+  },
+  {
+    "id": "speak-of-the-devil",
+    "english": "speak of the devil",
+    "japanese": "噂をすれば影がさす",
+    "tags": ["日常会話", "イディオム", "偶然"],
+    "nuance": "誰かの話をしていたら、まさにその本人が現れたときに使う決まり文句。驚きと軽いユーモアを伴うニュアンス。",
+    "nativeExamples": [
+      "Speak of the devil, here comes Tom right now!",
+      "We were just talking about you — speak of the devil!"
+    ],
+    "tiktokUrl": "https://www.tiktok.com/@learnenglishwithemma/video/7011234567890128"
+  },
+  {
+    "id": "once-in-a-blue-moon",
+    "english": "once in a blue moon",
+    "japanese": "ごくまれに、めったにない",
+    "tags": ["日常会話", "頻度", "イディオム"],
+    "nuance": "\"rarely\" を強調した詩的な言い回し。頻度がとても低いことをユーモラスに伝えたいときに使われる。",
+    "nativeExamples": [
+      "We only eat out once in a blue moon.",
+      "He calls his parents once in a blue moon, usually on holidays."
+    ],
+    "tiktokUrl": "https://www.tiktok.com/@englishwithlucy/video/7011234567890129"
+  },
+  {
+    "id": "cost-an-arm-and-a-leg",
+    "english": "cost an arm and a leg",
+    "japanese": "とても高くつく、法外な値段だ",
+    "tags": ["日常会話", "お金", "イディオム"],
+    "nuance": "値段が非常に高いことを強調する誇張表現。\"expensive\" だけでは伝わらない驚きや不満のニュアンスを込められる。",
+    "nativeExamples": [
+      "That new laptop cost me an arm and a leg.",
+      "Renting an apartment in Tokyo can cost an arm and a leg."
+    ],
+    "tiktokUrl": "https://www.tiktok.com/@speakenglishwithvanessa/video/7011234567890130"
+  },
+  {
+    "id": "hang-in-there",
+    "english": "hang in there",
+    "japanese": "頑張って、あきらめないで",
+    "tags": ["日常会話", "励まし", "イディオム"],
+    "nuance": "困難な状況にいる相手を励ますときのカジュアルな一言。\"don't give up\" よりも柔らかく親しみやすい響きがある。",
+    "nativeExamples": [
+      "I know work has been tough lately, but hang in there.",
+      "Hang in there — the exam results will be out soon."
+    ],
+    "tiktokUrl": "https://www.tiktok.com/@learnenglishwithemma/video/7011234567890131"
+  },
+  {
+    "id": "get-the-ball-rolling",
+    "english": "get the ball rolling",
+    "japanese": "物事を始動させる、着手する",
+    "tags": ["ビジネス", "イディオム", "開始"],
+    "nuance": "プロジェクトや議論を開始するときに使う表現。会議の冒頭やビジネスメールで \"Let's get the ball rolling\" のように頻繁に登場する。",
+    "nativeExamples": [
+      "Let's get the ball rolling on the new marketing campaign.",
+      "I'll send the first draft to get the ball rolling."
+    ],
+    "tiktokUrl": "https://www.tiktok.com/@englishwithlucy/video/7011234567890132"
+  }
+]
